@@ -11,10 +11,10 @@
 
 <body>
   <div id="app">
-    <!-- Header -->
+
     <mi-header :active-view="vistaActiva" @navigate="mostrarVista"></mi-header>
 
-    <!-- Vistas -->
+
     <div class="container">
       <vista-inicio v-show="vistaActiva==='inicio'"></vista-inicio>
       <vista-menu v-show="vistaActiva==='menu'" :platos="platos" @agregar-favorito="toggleFavorito"></vista-menu>
@@ -22,14 +22,11 @@
       <vista-contacto v-show="vistaActiva==='contacto'"></vista-contacto>
     </div>
 
-    <!-- Footer -->
     <mi-footer></mi-footer>
   </div>
 
-  <!-- Vue 3 (CDN) -->
+  <!-- Vue 3 CDN-->
   <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
-
-  <!-- Archivos propios -->
   <script src="componentes.js"></script>
   <script src="script.js"></script>
 </body>

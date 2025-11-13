@@ -1,5 +1,3 @@
-// --- Componentes globales ---
-
 const MiHeader = {
   props: ['activeView'],
   emits: ['navigate'],
@@ -122,5 +120,4 @@ const VistaContacto = {
   `
 };
 
-// exportar todo en un solo objeto global
 window.__COMPONENTES__ = { MiHeader, MiFooter, VistaInicio, VistaMenu, VistaReservar, VistaContacto, PlatoCard };

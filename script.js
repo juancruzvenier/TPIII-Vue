@@ -31,7 +31,7 @@ const app = createApp({
   }
 });
 
-// registrar componentes
+
 app.component('mi-header', MiHeader);
 app.component('mi-footer', MiFooter);
 app.component('vista-inicio', VistaInicio);
@@ -40,5 +40,5 @@ app.component('vista-reservar', VistaReservar);
 app.component('vista-contacto', VistaContacto);
 app.component('plato-card', PlatoCard);
 
-// montar la app
+
 app.mount('#app');

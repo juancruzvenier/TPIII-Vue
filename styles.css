@@ -1,7 +1,6 @@
 :root {
     --bg: #faf7f5;
     --accent: #c76a22;
-    /* naranja cálido */
     --accent-dark: #9a4a10;
     --muted: #8d7f7a;
     --card-bg: #fff;
@@ -22,7 +21,6 @@ body {
     -moz-osx-font-smoothing: grayscale;
 }
 
-/* Header */
 .site-header {
     display: flex;
     justify-content: space-between;
@@ -71,7 +69,6 @@ body {
     box-shadow: 0 3px 0 rgba(0, 0, 0, 0.08);
 }
 
-/* Container */
 .container {
     display: flex;
     justify-content: center;
@@ -80,15 +77,12 @@ body {
     flex: 1 0 auto;
 }
 
-/* Hero */
 .hero {
     height: 500px;
-    /* dark linear-gradient overlay sobre la imagen */
     background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('./img/restaurante.jpg');
     background-size: cover;
     background-position: center;
     border-radius: 8px;
-    /* ya no hace falta el inset box-shadow para oscurecer */
     margin-bottom: 28px;
 }
 
@@ -127,7 +121,6 @@ body {
     cursor: pointer;
 }
 
-/* Menu section */
 .menu-section {
     padding: 30px 0 60px;
     text-align: center
@@ -143,7 +136,6 @@ body {
     margin-bottom: 20px
 }
 
-/* Grid platos */
 .grid-platos {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
@@ -151,7 +143,6 @@ body {
     margin-top: 20px;
 }
 
-/* Plato card */
 .plato-card {
     background: var(--card-bg);
     border-radius: 10px;
@@ -212,7 +203,6 @@ body {
     transform: scale(1.05)
 }
 
-/* Reservar */
 .reservar-section {
     padding: 20px 0 60px;
     max-width: 760px;
@@ -259,7 +249,6 @@ body {
     cursor: pointer
 }
 
-/* Mensajes */
 .error {
     color: #b00020;
     margin-top: 8px
@@ -270,7 +259,6 @@ body {
     margin-top: 8px
 }
 
-/* Contacto cards */
 .contact-cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -285,14 +273,13 @@ body {
     box-shadow: 0 6px 14px rgba(30, 20, 15, 0.04)
 }
 
-/* Footer */
 .site-footer {
     text-align: center;
     padding: 18px 8px;
     margin-top: 40px;
     background: #fff;
     border-top: 1px solid #efe8e5;
-    margin-top: auto; /* override previous fixed top margin */
+    margin-top: auto;
 }
 
 .site-footer p {
@@ -300,7 +287,6 @@ body {
     color: #7a6d66
 }
 
-/* Responsivo */
 @media (max-width:720px) {
     .hero {
         height: 320px
@@ -319,7 +305,6 @@ body {
     }
 }
 
-/* Make footer stick to bottom when content is short */
 html, body {
     height: 100%;
 }
