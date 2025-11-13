@@ -1,0 +1,331 @@
+:root {
+    --bg: #faf7f5;
+    --accent: #c76a22;
+    /* naranja cálido */
+    --accent-dark: #9a4a10;
+    --muted: #8d7f7a;
+    --card-bg: #fff;
+    --maxw: 1200px;
+    --radius: 10px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: #2b2b2b;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Header */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 20px;
+    background: #fff;
+    border-bottom: 1px solid #efe8e5;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px
+}
+
+.brand img {
+    width: 34px;
+    height: 34px;
+}
+
+.brand h1 {
+    font-size: 20px;
+    margin: 0;
+    font-weight: 700;
+    color: #2a2a2a
+}
+
+.main-nav button {
+    margin-left: 8px;
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: none;
+    background: #f6efe9;
+    cursor: pointer;
+    font-weight: 600;
+    color: #4b3f38;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.03);
+}
+
+.main-nav button.active {
+    background: var(--accent);
+    color: white;
+    box-shadow: 0 3px 0 rgba(0, 0, 0, 0.08);
+}
+
+/* Container */
+.container {
+    display: flex;
+    justify-content: center;
+    margin: 28px auto;
+    padding: 0 18px;
+    flex: 1 0 auto;
+}
+
+/* Hero */
+.hero {
+    height: 500px;
+    /* dark linear-gradient overlay sobre la imagen */
+    background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('./img/restaurante.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    /* ya no hace falta el inset box-shadow para oscurecer */
+    margin-bottom: 28px;
+}
+
+.hero-overlay {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    color: #fff;
+    padding: 0 20px;
+}
+
+.hero-overlay h2 {
+    font-size: 48px;
+    margin: 0 0 12px;
+    font-weight: 800;
+    letter-spacing: -1px
+}
+
+.hero-overlay p {
+    max-width: 900px;
+    margin: 0 0 20px;
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.9)
+}
+
+.cta {
+    background: var(--accent);
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Menu section */
+.menu-section {
+    padding: 30px 0 60px;
+    text-align: center
+}
+
+.menu-section h2 {
+    font-size: 36px;
+    margin-bottom: 6px
+}
+
+.menu-section .sub {
+    color: var(--muted);
+    margin-bottom: 20px
+}
+
+/* Grid platos */
+.grid-platos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 22px;
+    margin-top: 20px;
+}
+
+/* Plato card */
+.plato-card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(20, 20, 20, 0.06);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.plato-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover
+}
+
+.plato-body {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    flex: 1
+}
+
+.plato-body h3 {
+    margin: 0 0 8px;
+    font-size: 20px
+}
+
+.ingredientes {
+    color: #6b5e56;
+    font-size: 13px;
+    margin-bottom: 12px;
+    flex: 1
+}
+
+.plato-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+
+.precio {
+    color: var(--accent-dark);
+    font-size: 18px
+}
+
+.fav-btn {
+    border: none;
+    background: transparent;
+    font-size: 18px;
+    cursor: pointer;
+    opacity: 0.6
+}
+
+.fav-btn.fav {
+    color: var(--accent);
+    opacity: 1;
+    transform: scale(1.05)
+}
+
+/* Reservar */
+.reservar-section {
+    padding: 20px 0 60px;
+    max-width: 760px;
+    margin: 0 auto
+}
+
+.reserva-form {
+    display: grid;
+    gap: 12px
+}
+
+.reserva-form label {
+    display: flex;
+    flex-direction: column;
+    font-weight: 600;
+    color: #403a36
+}
+
+.reserva-form input,
+.reserva-form textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #e6ded8;
+    background: #fff
+}
+
+.reserva-form textarea {
+    min-height: 90px;
+    resize: vertical
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 6px
+}
+
+.btn-primario {
+    background: var(--accent);
+    color: #fff;
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer
+}
+
+/* Mensajes */
+.error {
+    color: #b00020;
+    margin-top: 8px
+}
+
+.success {
+    color: #116530;
+    margin-top: 8px
+}
+
+/* Contacto cards */
+.contact-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+    margin-top: 16px
+}
+
+.card {
+    background: #fff;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 6px 14px rgba(30, 20, 15, 0.04)
+}
+
+/* Footer */
+.site-footer {
+    text-align: center;
+    padding: 18px 8px;
+    margin-top: 40px;
+    background: #fff;
+    border-top: 1px solid #efe8e5;
+    margin-top: auto; /* override previous fixed top margin */
+}
+
+.site-footer p {
+    margin: 0;
+    color: #7a6d66
+}
+
+/* Responsivo */
+@media (max-width:720px) {
+    .hero {
+        height: 320px
+    }
+
+    .hero-overlay h2 {
+        font-size: 28px
+    }
+
+    .main-nav button {
+        padding: 8px 10px
+    }
+
+    .grid-platos {
+        gap: 14px
+    }
+}
+
+/* Make footer stick to bottom when content is short */
+html, body {
+    height: 100%;
+}
+
+#app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}

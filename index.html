@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>La Bella Cucina — TP SPA Vue</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div id="app">
+    <!-- Header -->
+    <mi-header :active-view="vistaActiva" @navigate="mostrarVista"></mi-header>
+
+    <!-- Vistas -->
+    <div class="container">
+      <vista-inicio v-show="vistaActiva==='inicio'"></vista-inicio>
+      <vista-menu v-show="vistaActiva==='menu'" :platos="platos" @agregar-favorito="toggleFavorito"></vista-menu>
+      <vista-reservar v-show="vistaActiva==='reservar'" v-model:reserva="reserva" @submit-reserva="procesarReserva"></vista-reservar>
+      <vista-contacto v-show="vistaActiva==='contacto'"></vista-contacto>
+    </div>
+
+    <!-- Footer -->
+    <mi-footer></mi-footer>
+  </div>
+
+  <!-- Vue 3 (CDN) -->
+  <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+
+  <!-- Archivos propios -->
+  <script src="componentes.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
